@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "meteo": {
     "ciel": "pluie",
-    "mini": 6,
-    "maxi": 8,
-    "pluie": 68,
-    "vent": 18
+    "mini": 7,
+    "maxi": 9,
+    "pluie": 48,
+    "vent": 21
   },
-  "texte": "Bonjour depuis Domagné ! En ce moment, le temps est pluvieux avec des températures comprises entre 6 et 8 degrés, un risque de pluie évalué à 68 pour cent et un vent soufflant jusqu'à 18 kilomètres par heure.\n\nPour profiter de cette journée fraîche et humide tout en restant au sec, nous vous conseillons de découvrir la richesse culturelle de Châteaugiron, d'admirer le patrimoine historique de Vitré ou de flâner à l'abri au Jardin du Bois-Cornillé.",
+  "texte": "Bonjour depuis Domagné ! En ce moment, le temps est pluvieux avec des températures comprises entre 7 et 9 degrés, un risque de pluie de quarante-huit pour cent et un vent soufflant jusqu'à vingt et un kilomètres par heure. \n\nPour profiter de cette journée fraîche et humide tout en restant bien abrité, nous vous conseillons de découvrir la richesse artistique des 3 CHA, de flâner dans les salles historiques du Château de Madame de Sévigné ou de vous détendre en savourant un bon repas au restaurant Le Bacchus.",
   "traductions": {}
 }
