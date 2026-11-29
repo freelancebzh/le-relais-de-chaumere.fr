@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "meteo": {
     "ciel": "pluie",
-    "mini": 7,
-    "maxi": 9,
-    "pluie": 48,
-    "vent": 21
+    "mini": 5,
+    "maxi": 11,
+    "pluie": 73,
+    "vent": 13
   },
-  "texte": "Bonjour depuis Domagné ! En ce moment, le temps est pluvieux avec des températures comprises entre 7 et 9 degrés, un risque de pluie de quarante-huit pour cent et un vent soufflant jusqu'à vingt et un kilomètres par heure. \n\nPour profiter de cette journée fraîche et humide tout en restant bien abrité, nous vous conseillons de découvrir la richesse artistique des 3 CHA, de flâner dans les salles historiques du Château de Madame de Sévigné ou de vous détendre en savourant un bon repas au restaurant Le Bacchus.",
+  "texte": "Bonjour depuis Domagné ! Sous une pluie fine et un thermomètre affichant entre 5 et 11 degrés, le temps invite aujourd'hui à la douceur et aux activités bien au abri, alors que le vent souffle doucement jusqu'à 13 kilomètres par heure.\n\nPour profiter de cette journée humide sans attraper froid, partez à la découverte des trésors culturels de la région en visitant le Château de Madame de Sévigné ou en vous plongeant dans l'ambiance artistique des 3 CHA. Vous pouvez également flâner au chaud en explorant les collections de l'artothèque du Quai des arts, des idées parfaites pour allier évasion et confort loin des intempéries.",
   "traductions": {}
 }
