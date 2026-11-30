@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "meteo": {
-    "ciel": "pluie",
-    "mini": 5,
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 4,
     "maxi": 11,
-    "pluie": 73,
-    "vent": 13
+    "pluie": 20,
+    "vent": 16
   },
-  "texte": "Bonjour depuis Domagné ! Sous une pluie fine et un thermomètre affichant entre 5 et 11 degrés, le temps invite aujourd'hui à la douceur et aux activités bien au abri, alors que le vent souffle doucement jusqu'à 13 kilomètres par heure.\n\nPour profiter de cette journée humide sans attraper froid, partez à la découverte des trésors culturels de la région en visitant le Château de Madame de Sévigné ou en vous plongeant dans l'ambiance artistique des 3 CHA. Vous pouvez également flâner au chaud en explorant les collections de l'artothèque du Quai des arts, des idées parfaites pour allier évasion et confort loin des intempéries.",
+  "texte": "Bonjour depuis Domagné ! Aujourd'hui, le ciel oscille entre éclaircies et passages nuageux, avec des températures douces allant de 4 à 11 °C. Le vent reste discret et le risque de pluie est faible, ce qui offre une belle opportunité pour profiter de notre belle région d'Ille-et-Vilaine sans se presser.\n\nPour votre journée, nous vous conseillons de flâner dans les rues historiques de Vitré ou de découvrir le charmant patrimoine de Châteaugiron tout proche. Si vous préférez une agréable promenade en plein air, le Jardin du Bois-Cornillé constitue une halte idéale pour apprécier le calme et la nature environnante en toute sérénité.",
   "traductions": {}
 }
