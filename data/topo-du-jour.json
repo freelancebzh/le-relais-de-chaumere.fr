@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "meteo": {
-    "ciel": "pluie",
-    "mini": 8,
-    "maxi": 11,
-    "pluie": 35,
-    "vent": 15
+    "ciel": "brouillard",
+    "mini": 6,
+    "maxi": 9,
+    "pluie": 3,
+    "vent": 12
   },
-  "texte": "Bonjour depuis Domagné où le temps est bien automnal aujourd'hui avec quelques averses, des températures fraîches oscillant entre 8 et 11 degrés et un léger vent qui invite à la douceur de l'intérieur. \n\nPour profiter de cette journée humide, nous vous conseillons de flâner à l'abri dans le charmant centre de Vitré ou de découvrir les expositions contemporaines des 3 CHA. Vous pouvez aussi opter pour une pause gourmande ou culturelle à Châteaugiron avant de retrouver la chaleur réconfortante du gîte ce soir.",
+  "texte": "Bonjour depuis Domagné ! Ce matin, un voile de brouillard enveloppe notre belle campagne avec des températures comprises entre 6 et 9 degrés, tandis que le vent reste très discret et que la pluie nous oublie aujourd'hui.\n\nPour profiter de cette atmosphère mystérieuse, nous vous conseillons une belle promenade revigorante à Vitré pour admirer son architecture médiévale, ou une visite enrichissante au Château de Madame de Sévigné. Si vous préférez flâner à l'abri, le Parc Ar Milin' à Châteaugiron vous offre une parenthèse bucolique idéale avant de revenir vous réchauffer au coin du feu au gîte.",
   "traductions": {}
 }
