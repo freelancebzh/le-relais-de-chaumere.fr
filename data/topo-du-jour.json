@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "meteo": {
-    "ciel": "brouillard",
-    "mini": 6,
-    "maxi": 9,
-    "pluie": 3,
-    "vent": 12
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 3,
+    "maxi": 7,
+    "pluie": 0,
+    "vent": 15
   },
-  "texte": "Bonjour depuis Domagné ! Ce matin, un voile de brouillard enveloppe notre belle campagne avec des températures comprises entre 6 et 9 degrés, tandis que le vent reste très discret et que la pluie nous oublie aujourd'hui.\n\nPour profiter de cette atmosphère mystérieuse, nous vous conseillons une belle promenade revigorante à Vitré pour admirer son architecture médiévale, ou une visite enrichissante au Château de Madame de Sévigné. Si vous préférez flâner à l'abri, le Parc Ar Milin' à Châteaugiron vous offre une parenthèse bucolique idéale avant de revenir vous réchauffer au coin du feu au gîte.",
+  "texte": "Bonjour depuis Domagné ! Aujourd'hui, le ciel oscille entre éclaircies et passages nuageux avec des températures fraîches comprises entre 3 et 7 degrés. Le vent reste calme et, bonne nouvelle, aucun risque de pluie n'est annoncé pour vos balades.\n\nProfitez de cette belle journée calme pour flâner dans les rues de Vitré et admirer son riche patrimoine médiéval. Vous pouvez aussi opter pour une escapade nature en explorant le magnifique Jardin du Bois-Cornillé, ou vous détendre lors d'une jolie marche le long de la promenade Henri Chesnais.",
   "traductions": {}
 }
