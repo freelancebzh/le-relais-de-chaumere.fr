@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "meteo": {
-    "ciel": "ciel peu nuageux à nuageux",
-    "mini": 3,
-    "maxi": 7,
+    "ciel": "bruine",
+    "mini": 1,
+    "maxi": 4,
     "pluie": 0,
-    "vent": 15
+    "vent": 11
   },
-  "texte": "Bonjour depuis Domagné ! Aujourd'hui, le ciel oscille entre éclaircies et passages nuageux avec des températures fraîches comprises entre 3 et 7 degrés. Le vent reste calme et, bonne nouvelle, aucun risque de pluie n'est annoncé pour vos balades.\n\nProfitez de cette belle journée calme pour flâner dans les rues de Vitré et admirer son riche patrimoine médiéval. Vous pouvez aussi opter pour une escapade nature en explorant le magnifique Jardin du Bois-Cornillé, ou vous détendre lors d'une jolie marche le long de la promenade Henri Chesnais.",
+  "texte": "Bonjour depuis Domagné où le temps est à la bruine avec des températures comprises entre 1 et 4 degrés, sans risque de pluie et sous un léger vent atteignant 11 kilomètres par heure. \n\nPour profiter de cette atmosphère fraîche et feutrée, nous vous conseillons de découvrir le patrimoine de Châteaugiron ou de flâner à Vitré. Vous pouvez également opter pour une visite au charmant Jardin du Bois-Cornillé ou explorer les richesses culturelles des 3 CHA.",
   "traductions": {}
 }
