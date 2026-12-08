@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "meteo": {
-    "ciel": "bruine",
+    "ciel": "brouillard",
     "mini": 1,
-    "maxi": 4,
+    "maxi": 8,
     "pluie": 0,
-    "vent": 11
+    "vent": 9
   },
-  "texte": "Bonjour depuis Domagné où le temps est à la bruine avec des températures comprises entre 1 et 4 degrés, sans risque de pluie et sous un léger vent atteignant 11 kilomètres par heure. \n\nPour profiter de cette atmosphère fraîche et feutrée, nous vous conseillons de découvrir le patrimoine de Châteaugiron ou de flâner à Vitré. Vous pouvez également opter pour une visite au charmant Jardin du Bois-Cornillé ou explorer les richesses culturelles des 3 CHA.",
+  "texte": "Bonjour depuis Domagné ! Le temps est aujourd'hui brumeux avec des températures comprises entre 1 et 8 degrés et un vent très léger, l'idéal pour profiter d'une ambiance feutrée et mystérieuse dans notre belle campagne bretonne.\n\nPour occuper votre journée au chaud ou sous la brume, nous vous conseillons de découvrir la richesse artistique des 3 CHA, de flâner tranquillement à Châteaugiron ou de partir explorer le magnifique Jardin du Bois-Cornillé tout proche pour admirer les brumes matinales.",
   "traductions": {}
 }
