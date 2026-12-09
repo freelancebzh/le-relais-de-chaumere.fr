@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "meteo": {
-    "ciel": "brouillard",
-    "mini": 1,
-    "maxi": 8,
-    "pluie": 0,
-    "vent": 9
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 7,
+    "maxi": 12,
+    "pluie": 13,
+    "vent": 17
   },
-  "texte": "Bonjour depuis Domagné ! Le temps est aujourd'hui brumeux avec des températures comprises entre 1 et 8 degrés et un vent très léger, l'idéal pour profiter d'une ambiance feutrée et mystérieuse dans notre belle campagne bretonne.\n\nPour occuper votre journée au chaud ou sous la brume, nous vous conseillons de découvrir la richesse artistique des 3 CHA, de flâner tranquillement à Châteaugiron ou de partir explorer le magnifique Jardin du Bois-Cornillé tout proche pour admirer les brumes matinales.",
+  "texte": "Bonjour depuis Domagné ! Côté météo, nous profitons aujourd'hui d'un ciel peu nuageux à nuageux avec des températures comprises entre 7 et 12 degrés, un petit vent de saison et un risque de pluie minime. \n\nPour en profiter, nous vous conseillons une belle balade au Jardin du Bois-Cornillé ou une visite culturelle au Château de Madame de Sévigné. Si vous préférez flâner au chaud, direction Châteaugiron pour découvrir Les 3 CHA ou admirer le patrimoine local avant de revenir vous détendre au gîte.",
   "traductions": {}
 }
