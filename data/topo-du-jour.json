@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "meteo": {
-    "ciel": "ciel peu nuageux à nuageux",
-    "mini": 7,
+    "ciel": "pluie",
+    "mini": 9,
     "maxi": 12,
-    "pluie": 13,
-    "vent": 17
+    "pluie": 80,
+    "vent": 25
   },
-  "texte": "Bonjour depuis Domagné ! Côté météo, nous profitons aujourd'hui d'un ciel peu nuageux à nuageux avec des températures comprises entre 7 et 12 degrés, un petit vent de saison et un risque de pluie minime. \n\nPour en profiter, nous vous conseillons une belle balade au Jardin du Bois-Cornillé ou une visite culturelle au Château de Madame de Sévigné. Si vous préférez flâner au chaud, direction Châteaugiron pour découvrir Les 3 CHA ou admirer le patrimoine local avant de revenir vous détendre au gîte.",
+  "texte": "Bonjour depuis Domagné ! Entre neuf et douze degrés et un bon risque de pluie aujourd'hui, le vent souffle jusqu'à vingt-cinq kilomètres par heure, ce qui invite à privilégier les visites abritées.\n\nPour profiter de cette journée malgré les intempéries tout en restant tout près, vous pouvez découvrir le charmant Parc Ar Milin' ou opter pour une escapade culturelle aux 3 CHA.",
   "traductions": {}
 }
