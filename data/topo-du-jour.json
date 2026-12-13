@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "meteo": {
-    "ciel": "averses",
-    "mini": 8,
-    "maxi": 11,
-    "pluie": 70,
-    "vent": 15
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 6,
+    "maxi": 12,
+    "pluie": 53,
+    "vent": 16
   },
-  "texte": "Bonjour depuis Domagné ! Entre deux averses et des températures oscillant entre 8 et 11 degrés, le ciel breton nous offre aujourd'hui une ambiance bien vivifiante avec un petit vent discret, idéal pour flâner sous un parapluie bien accroché.\n\nPour profiter de cette journée fraîche, pourquoi ne pas partir à la découverte du patrimoine local en visitant le magnifique Château de Madame de Sévigné ou en vous abritant sous les superbes halles lors du marché de La Guerche-de-Bretagne ? Vous pouvez aussi opter pour une escapade culturelle en allant admirer les expositions aux 3 CHA, avant de retrouver le confort douillet du gîte au coin du feu.",
+  "texte": "Bonjour de Domagné ! Le temps du jour alterne entre passages nuageux et ciel peu nuageux, avec des températures douces oscillant entre 6 et 12 degrés, un petit vent modéré et un risque de pluie qu'il faudra surveiller.\n\nPour profiter de cette belle journée dans notre région, nous vous conseillons de flâner dans les charmantes rues de Vitré ou de découvrir le magnifique patrimoine de Châteaugiron. Si vous préférez une échappée en pleine nature, une promenade au Jardin du Bois-Cornillé s'annonce idéale pour apprécier la quiétude des environs avant de retrouver le confort douillet du gîte.",
   "traductions": {}
 }
