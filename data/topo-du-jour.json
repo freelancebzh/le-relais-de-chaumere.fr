@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "meteo": {
     "ciel": "ciel peu nuageux à nuageux",
-    "mini": 6,
-    "maxi": 12,
-    "pluie": 53,
-    "vent": 16
+    "mini": 10,
+    "maxi": 13,
+    "pluie": 10,
+    "vent": 15
   },
-  "texte": "Bonjour de Domagné ! Le temps du jour alterne entre passages nuageux et ciel peu nuageux, avec des températures douces oscillant entre 6 et 12 degrés, un petit vent modéré et un risque de pluie qu'il faudra surveiller.\n\nPour profiter de cette belle journée dans notre région, nous vous conseillons de flâner dans les charmantes rues de Vitré ou de découvrir le magnifique patrimoine de Châteaugiron. Si vous préférez une échappée en pleine nature, une promenade au Jardin du Bois-Cornillé s'annonce idéale pour apprécier la quiétude des environs avant de retrouver le confort douillet du gîte.",
+  "texte": "Bonjour depuis Domagné ! Le ciel est aujourd'hui peu nuageux à nuageux, avec des températures douces oscillant entre 10 et 13 degrés, un tout petit risque de pluie de dix pour cent et une brise légère n'excédant pas quinze kilomètres par heure.\n\nPour profiter de cette belle journée, nous vous conseillons une agréable promenade au Jardin du Bois-Cornillé ou une escapade culturelle pour découvrir Les 3 CHA. Vous pouvez également flâner dans les charmantes rues de Vitré.",
   "traductions": {}
 }
