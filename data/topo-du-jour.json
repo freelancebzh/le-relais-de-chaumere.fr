@@ -4,9 +4,9 @@
     "ciel": "pluie",
     "mini": 6,
     "maxi": 10,
-    "pluie": 53,
-    "vent": 18
+    "pluie": 48,
+    "vent": 19
   },
-  "texte": "Bonjour depuis Domagné où la journée s'annonce fraîche et pluvieuse, avec des températures oscillant entre 6 et 10 degrés sous un vent modéré. Pas de panique, le gîte est bien au chaud pour cocooner ou planifier vos prochaines découvertes bretonnes.\n\nPour profiter de cette journée humide sans attraper froid, filez admirer les expositions des 3 CHA ou poussez les portes de l'artothèque du Quai des arts pour une immersion culturelle tout en douceur. Si la pluie fait une courte pause, enfilez vos bottes pour une balade revigorante au Jardin du Bois-Cornillé avant de revenir vous réchauffer au coin du feu.",
+  "texte": "Bonjour de Domagné où le ciel nous offre aujourd'hui une ambiance bien bretonne avec de la pluie, des températures comprises entre 6 et 10 degrés et un petit vent rafraîchissant. \n\nPour profiter de cette journée humide bien au sec, nous vous conseillons de découvrir les expositions des 3 CHA ou de flâner tranquillement au Parc Ar Milin'.",
   "traductions": {}
 }
