@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "meteo": {
-    "ciel": "pluie",
+    "ciel": "ciel peu nuageux à nuageux",
     "mini": 6,
     "maxi": 10,
-    "pluie": 48,
-    "vent": 19
+    "pluie": 40,
+    "vent": 20
   },
-  "texte": "Bonjour de Domagné où le ciel nous offre aujourd'hui une ambiance bien bretonne avec de la pluie, des températures comprises entre 6 et 10 degrés et un petit vent rafraîchissant. \n\nPour profiter de cette journée humide bien au sec, nous vous conseillons de découvrir les expositions des 3 CHA ou de flâner tranquillement au Parc Ar Milin'.",
+  "texte": "Bonjour depuis notre gîte à Domagné ! Côté météo, le ciel hésite aujourd'hui entre passages nuageux et éclaircies, avec des températures fraîches oscillant entre 6 et 10 degrés et un petit vent discret. Même s'il y a un léger risque de pluie, la journée reste idéale pour profiter de notre belle région.\n\nPour occuper votre journée, nous vous conseillons une belle balade revigorante autour du Plan d'Eau de la Cantache, parfaite pour prendre l'air. Vous pouvez ensuite flâner dans les rues pittoresques de Châteaugiron pour découvrir son patrimoine, ou bien pousser jusqu'à Vitré pour admirer son impressionnant château fort et ses ruelles médiévales.",
   "traductions": {}
 }
