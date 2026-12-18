@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "meteo": {
-    "ciel": "ciel peu nuageux à nuageux",
-    "mini": 6,
+    "ciel": "averses",
+    "mini": 7,
     "maxi": 10,
-    "pluie": 40,
-    "vent": 20
+    "pluie": 98,
+    "vent": 24
   },
-  "texte": "Bonjour depuis notre gîte à Domagné ! Côté météo, le ciel hésite aujourd'hui entre passages nuageux et éclaircies, avec des températures fraîches oscillant entre 6 et 10 degrés et un petit vent discret. Même s'il y a un léger risque de pluie, la journée reste idéale pour profiter de notre belle région.\n\nPour occuper votre journée, nous vous conseillons une belle balade revigorante autour du Plan d'Eau de la Cantache, parfaite pour prendre l'air. Vous pouvez ensuite flâner dans les rues pittoresques de Châteaugiron pour découvrir son patrimoine, ou bien pousser jusqu'à Vitré pour admirer son impressionnant château fort et ses ruelles médiévales.",
+  "texte": "Bonjour depuis Domagné où le ciel nous joue des tours aujourd'hui, alternant entre averses et fraîcheur avec des températures comprises entre 7 et 10 degrés. Ne vous laissez pas décourager par ce risque de pluie bien présent et ce petit vent, car la région regorge de merveilles à découvrir bien à l'abri ou lors d'une éclaircie.\n\nPour profiter de votre journée malgré la météo, filez à l'artothèque du Quai des arts pour une belle dose de culture, ou offrez-vous une pause chaleureuse en poussant la porte du Bacchus. Si le temps se découvre un peu, une escapade pour admirer les superbes décors du Château de Madame de Sévigné complétera parfaitement votre programme.",
   "traductions": {}
 }
