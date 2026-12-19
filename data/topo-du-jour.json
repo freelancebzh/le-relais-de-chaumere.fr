@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "meteo": {
     "ciel": "averses",
-    "mini": 7,
-    "maxi": 10,
-    "pluie": 98,
-    "vent": 24
+    "mini": 8,
+    "maxi": 11,
+    "pluie": 100,
+    "vent": 30
   },
-  "texte": "Bonjour depuis Domagné où le ciel nous joue des tours aujourd'hui, alternant entre averses et fraîcheur avec des températures comprises entre 7 et 10 degrés. Ne vous laissez pas décourager par ce risque de pluie bien présent et ce petit vent, car la région regorge de merveilles à découvrir bien à l'abri ou lors d'une éclaircie.\n\nPour profiter de votre journée malgré la météo, filez à l'artothèque du Quai des arts pour une belle dose de culture, ou offrez-vous une pause chaleureuse en poussant la porte du Bacchus. Si le temps se découvre un peu, une escapade pour admirer les superbes décors du Château de Madame de Sévigné complétera parfaitement votre programme.",
+  "texte": "Bonjour depuis Domagné ! Entre averses bien ancrées, fraîcheur oscillant entre 8 et 11 degrés et un vent soufflant jusqu'à 30 kilomètres par heure, notre journée s'annonce résolument automnale et invite à la prudence sur les routes de notre belle Ille-et-Vilaine. \n\nPour profiter de cette atmosphère sans craindre la pluie, nous vous conseillons de flâner à l'abri au Château de Madame de Sévigné ou de découvrir les richesses culturelles et artistiques proposées par Les 3 CHA. C'est l'occasion idéale de conjuguer découverte du patrimoine local et moments bien au chaud avant de retrouver le confort de notre gîte.",
   "traductions": {}
 }
