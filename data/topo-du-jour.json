@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "meteo": {
     "ciel": "averses",
-    "mini": 8,
-    "maxi": 11,
-    "pluie": 100,
-    "vent": 30
+    "mini": 7,
+    "maxi": 10,
+    "pluie": 90,
+    "vent": 25
   },
-  "texte": "Bonjour depuis Domagné ! Entre averses bien ancrées, fraîcheur oscillant entre 8 et 11 degrés et un vent soufflant jusqu'à 30 kilomètres par heure, notre journée s'annonce résolument automnale et invite à la prudence sur les routes de notre belle Ille-et-Vilaine. \n\nPour profiter de cette atmosphère sans craindre la pluie, nous vous conseillons de flâner à l'abri au Château de Madame de Sévigné ou de découvrir les richesses culturelles et artistiques proposées par Les 3 CHA. C'est l'occasion idéale de conjuguer découverte du patrimoine local et moments bien au chaud avant de retrouver le confort de notre gîte.",
+  "texte": "Bonjour depuis Domagné ! Entre averses passagères et vent frais soufflant jusqu'à 25 km/h, le thermomètre joue les timides aujourd'hui avec des températures comprises entre 7 et 10 degrés et un risque de pluie bien présent. \n\nPour profiter de cette journée malgré tout, nous vous conseillons une belle balade au Jardin du Bois-Cornillé ou une visite culturelle aux 3 CHA. Si vous préférez rester au chaud, direction Châteaugiron pour flâner et apprécier le charme des environs avant de rentrer vous réchauffer au gîte.",
   "traductions": {}
 }
