@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "meteo": {
     "ciel": "averses",
-    "mini": 7,
-    "maxi": 10,
-    "pluie": 90,
-    "vent": 25
+    "mini": 4,
+    "maxi": 9,
+    "pluie": 100,
+    "vent": 21
   },
-  "texte": "Bonjour depuis Domagné ! Entre averses passagères et vent frais soufflant jusqu'à 25 km/h, le thermomètre joue les timides aujourd'hui avec des températures comprises entre 7 et 10 degrés et un risque de pluie bien présent. \n\nPour profiter de cette journée malgré tout, nous vous conseillons une belle balade au Jardin du Bois-Cornillé ou une visite culturelle aux 3 CHA. Si vous préférez rester au chaud, direction Châteaugiron pour flâner et apprécier le charme des environs avant de rentrer vous réchauffer au gîte.",
+  "texte": "Bonjour depuis Domagné ! C'est une journée fraîche et bien arrosée qui nous attend avec des averses continues, des températures comprises entre 4 et 9 degrés et un petit vent sensible qui souffle jusqu'à 21 kilomètres par heure. \n\nPour profiter de cette ambiance cocooning sans craindre les gouttes, partez à la découverte des superbes expositions proposées aux 3 CHA ou poussez les portes de l'artothèque du Quai des arts. Vous pouvez également flâner au sec dans les rues historiques de Vitré ou de Châteaugiron pour admirer leur riche patrimoine.",
   "traductions": {}
 }
