@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "meteo": {
-    "ciel": "averses",
-    "mini": 4,
-    "maxi": 9,
-    "pluie": 100,
-    "vent": 21
+    "ciel": "pluie",
+    "mini": 6,
+    "maxi": 12,
+    "pluie": 40,
+    "vent": 15
   },
-  "texte": "Bonjour depuis Domagné ! C'est une journée fraîche et bien arrosée qui nous attend avec des averses continues, des températures comprises entre 4 et 9 degrés et un petit vent sensible qui souffle jusqu'à 21 kilomètres par heure. \n\nPour profiter de cette ambiance cocooning sans craindre les gouttes, partez à la découverte des superbes expositions proposées aux 3 CHA ou poussez les portes de l'artothèque du Quai des arts. Vous pouvez également flâner au sec dans les rues historiques de Vitré ou de Châteaugiron pour admirer leur riche patrimoine.",
+  "texte": "Bonjour depuis Domagné ! Côté météo, cette journée s'annonce sous le signe de la pluie avec des températures comprises entre 6 et 12 degrés, un petit vent discret jusqu'à 15 kilomètres par heure et un risque de précipitations évalué à 40 pour cent.\n\nPour occuper votre journée malgré ces averses sans quitter notre belle région, nous vous conseillons une agréable visite au Château de Madame de Sévigné ou une escapade culturelle aux 3 CHA. Vous pouvez aussi profiter d'un moment gourmand et chaleureux en vous installant au Bacchus ou en découvrant les charmes de Châteaugiron.",
   "traductions": {}
 }
