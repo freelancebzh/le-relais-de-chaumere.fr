@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "meteo": {
-    "ciel": "pluie",
-    "mini": 6,
-    "maxi": 12,
-    "pluie": 40,
-    "vent": 15
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 9,
+    "maxi": 13,
+    "pluie": 0,
+    "vent": 13
   },
-  "texte": "Bonjour depuis Domagné ! Côté météo, cette journée s'annonce sous le signe de la pluie avec des températures comprises entre 6 et 12 degrés, un petit vent discret jusqu'à 15 kilomètres par heure et un risque de précipitations évalué à 40 pour cent.\n\nPour occuper votre journée malgré ces averses sans quitter notre belle région, nous vous conseillons une agréable visite au Château de Madame de Sévigné ou une escapade culturelle aux 3 CHA. Vous pouvez aussi profiter d'un moment gourmand et chaleureux en vous installant au Bacchus ou en découvrant les charmes de Châteaugiron.",
+  "texte": "Bonjour depuis Domagné ! Côté météo, le ciel hésite aujourd'hui entre nuages et belles éclaircies avec un mercure compris entre 9 et 13 degrés, zéro risque de pluie et un petit vent bien discret pour profiter de notre belle campagne bretonne.\n\nPour occuper votre journée, nous vous conseillons une jolie balade du côté du Jardin du Bois-Cornillé ou une escapade historique pour admirer le riche patrimoine de Vitré. Vous pouvez aussi flâner tranquillement dans les rues de Châteaugiron pour apprécier pleinement le charme de notre secteur.",
   "traductions": {}
 }
