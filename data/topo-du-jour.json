@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "meteo": {
-    "ciel": "ciel peu nuageux à nuageux",
-    "mini": 9,
-    "maxi": 13,
-    "pluie": 0,
-    "vent": 13
+    "ciel": "pluie",
+    "mini": 7,
+    "maxi": 11,
+    "pluie": 75,
+    "vent": 24
   },
-  "texte": "Bonjour depuis Domagné ! Côté météo, le ciel hésite aujourd'hui entre nuages et belles éclaircies avec un mercure compris entre 9 et 13 degrés, zéro risque de pluie et un petit vent bien discret pour profiter de notre belle campagne bretonne.\n\nPour occuper votre journée, nous vous conseillons une jolie balade du côté du Jardin du Bois-Cornillé ou une escapade historique pour admirer le riche patrimoine de Vitré. Vous pouvez aussi flâner tranquillement dans les rues de Châteaugiron pour apprécier pleinement le charme de notre secteur.",
+  "texte": "Bonjour depuis Domagné où le temps est bien automnal aujourd'hui, avec une pluie fine qui rafraîchit l'atmosphère et des températures comprises entre 7 et 11 degrés. Le vent souffle légèrement jusqu'à 24 kilomètres par heure, ce qui invite à privilégier des activités bien au chaud et à prendre le temps de flâner à l'abri.\n\nPour profiter de cette journée humide sans attraper froid, vous pouvez par exemple partir à la découverte du patrimoine couvert de Châteaugiron et admirer son château, ou bien pousser jusqu'à Vitré pour visiter sa magnifique cité médiévale et ses ruelles pittoresques. C'est le moment idéal pour savourer le charme de notre belle région d'Ille-et-Vilaine en toute sérénité.",
   "traductions": {}
 }
