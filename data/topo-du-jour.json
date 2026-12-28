@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "meteo": {
-    "ciel": "pluie",
-    "mini": 7,
-    "maxi": 11,
-    "pluie": 48,
-    "vent": 17
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 6,
+    "maxi": 12,
+    "pluie": 8,
+    "vent": 20
   },
-  "texte": "Bonjour depuis Domagné ! C'est une journée fraîche et pluvieuse qui s'annonce, avec des températures oscillant entre 7 et 11 degrés et un petit vent bien breton.\n\nPour profiter de cette atmosphère douillette sans craindre les averses, filez flâner au sec dans les superbes salles du Château de Madame de Sévigné ou offrez-vous une pause culturelle en visitant Les 3 CHA.",
+  "texte": "Bonjour depuis Domagné ! Aujourd'hui, le ciel oscille entre éclaircies et passages nuageux, avec des températures douces allant de 6 à 12 degrés et un petit vent léger. C'est une météo idéale pour flâner et découvrir les environs sans se presser.\n\nPour profiter de cette belle journée, nous vous conseillons une charmante promenade au Jardin du Bois-Cornillé ou une escapade culturelle pour admirer le patrimoine de Vitré. Vous pouvez également opter pour une visite du magnifique Château de Madame de Sévigné à Châteaugiron, avant de revenir vous détendre bien au warm dans notre gîte. Passez une excellente journée en Ille-et-Vilaine !",
   "traductions": {}
 }
