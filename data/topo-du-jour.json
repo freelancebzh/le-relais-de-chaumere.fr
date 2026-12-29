@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "meteo": {
     "ciel": "ciel peu nuageux à nuageux",
-    "mini": 6,
+    "mini": 7,
     "maxi": 12,
     "pluie": 8,
-    "vent": 20
+    "vent": 16
   },
-  "texte": "Bonjour depuis Domagné ! Aujourd'hui, le ciel oscille entre éclaircies et passages nuageux, avec des températures douces allant de 6 à 12 degrés et un petit vent léger. C'est une météo idéale pour flâner et découvrir les environs sans se presser.\n\nPour profiter de cette belle journée, nous vous conseillons une charmante promenade au Jardin du Bois-Cornillé ou une escapade culturelle pour admirer le patrimoine de Vitré. Vous pouvez également opter pour une visite du magnifique Château de Madame de Sévigné à Châteaugiron, avant de revenir vous détendre bien au warm dans notre gîte. Passez une excellente journée en Ille-et-Vilaine !",
+  "texte": "Bonjour depuis Domagné ! C'est une belle journée qui s'annonce avec un ciel partagé entre nuages et belles éclaircies, des températures comprises entre 7 et 12 degrés et un petit vent très modéré pour profiter",
   "traductions": {}
 }
