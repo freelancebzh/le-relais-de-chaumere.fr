@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "meteo": {
-    "ciel": "pluie",
-    "mini": 7,
-    "maxi": 11,
-    "pluie": 100,
-    "vent": 23
+    "ciel": "ciel peu nuageux à nuageux",
+    "mini": 5,
+    "maxi": 7,
+    "pluie": 75,
+    "vent": 22
   },
-  "texte": "Bonjour depuis Domagné ! C'est une journée bien fraîche et pluvieuse qui s'annonce aujourd'hui, avec des températures oscillant entre 7 et 11 degrés et un petit vent bien breton. Pas de panique, le parapluie de rigueur vous permettra de profiter pleinement des environs.\n\nPour occuper votre journée au sec, nous vous conseillons de découvrir le patrimoine couvert en partant explorer les superbes expositions des 3 CHA, ou de flâner tranquillement à Châteaugiron et dans le charmant centre historique de Vitré.",
+  "texte": "Bonjour depuis Domagné ! Le ciel est aujourd'hui peu nuageux à nuageux avec des températures comprises entre 5 et 7 degrés, un risque de pluie de 75 pour cent et un vent soufflant jusqu'à 22 kilomètres par heure.\n\nPour profiter de cette journée malgré le temps variable, nous vous conseillons de découvrir la charmante commune de Châteaugiron, de flâner dans les rues de Vitré ou de faire une halte gourmande au Bacchus.",
   "traductions": {}
 }
